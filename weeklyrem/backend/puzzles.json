@@ -1,0 +1,17 @@
+[
+  { "text": "I speak without a mouth and hear without ears. What am I?", "level": "low", "answer": "Echo" },
+  { "text": "What has keys but can't open locks?", "level": "low", "answer": "Piano" },
+  { "text": "What has hands but can’t clap?", "level": "low", "answer": "Clock" },
+  { "text": "I’m tall when I’m young and short when I’m old. What am I?", "level": "low", "answer": "Candle" },
+  { "text": "What has a head and a tail but no body?", "level": "low", "answer": "Coin" },
+  { "text": "The more you take, the more you leave behind. What am I?", "level": "medium", "answer": "Footsteps" },
+  { "text": "I have cities, but no houses. What am I?", "level": "medium", "answer": "Map" },
+  { "text": "What can travel around the world while staying in a corner?", "level": "medium", "answer": "Stamp" },
+  { "text": "What has many teeth but cannot bite?", "level": "medium", "answer": "Comb" },
+  { "text": "I’m always in front of you but can’t be seen. What am I?", "level": "medium", "answer": "Future" },
+  { "text": "What disappears as soon as you say its name?", "level": "hard", "answer": "Silence" },
+  { "text": "I can be cracked, made, told, and played. What am I?", "level": "hard", "answer": "Joke" },
+  { "text": "The more you take from me, the bigger I get. What am I?", "level": "hard", "answer": "Hole" },
+  { "text": "I have keys but no locks, space but no room. What am I?", "level": "hard", "answer": "Keyboard" },
+  { "text": "I am not alive, but I grow; I don’t have lungs, but I need air. What am I?", "level": "hard", "answer": "Fire" }
+]
